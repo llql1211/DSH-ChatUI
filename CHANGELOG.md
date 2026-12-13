@@ -11,6 +11,10 @@
 
 ## [未发布]
 
+### Added
+
+- 采用 MIT 协议开源：新增 `LICENSE`，并在 `package.json` 声明 `"license": "MIT"`。
+
 ## [0.1.0] - 2026-12-13
 
 ### Added

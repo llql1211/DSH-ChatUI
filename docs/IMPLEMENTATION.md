@@ -100,6 +100,6 @@ bundle patch 只有 [cordis.patch.yml](../cordis.patch.yml) 一行，把本包�
 8. 在插件页调亮度后胶囊立刻变化，刷新后保持。
 9. 卸载插件后胶囊消失、原生「新会话」按钮回来。
 
-## 发布前提醒
+## 协议与发布
 
-`package.json` 尚未声明 `license`；对外发布前建议补 `LICENSE` 并加上 `"license"` 字段（`engines.dsh` 已声明）。
+`package.json` 已声明 `"license": "MIT"`，仓库根目录含 `LICENSE`；`engines.dsh` 已声明。

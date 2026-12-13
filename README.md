@@ -107,4 +107,4 @@ dsh plugin --profile <你的 profile> remove @local/dsh-chat-ui
 
 ## License
 
-尚未声明开源协议；发布前建议补 `LICENSE` 并在 [package.json](./package.json) 加 `"license"`。
+本项目采用 [MIT 协议](./LICENSE) 开源。
