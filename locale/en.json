@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat and work modes",
+    "description": "Splits New Session into a lightweight chat mode backed by DSH's built-in chat preset (web search and fetch, latest reminder, compaction) and the full coding agent, with a dedicated chat session list and a sidebar mode capsule."
+  }
+}

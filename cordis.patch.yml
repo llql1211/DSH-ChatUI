@@ -1,0 +1,10 @@
+# Bundle patch for @local/dsh-chat-ui.
+#
+# One row mounts the package. There is no preset layer: chat sessions run on
+# DSH's built-in `chat` preset. The Host half creates and registers the chat
+# workspace directory; the Client half contributes the mode capsule, the chat
+# session list that replaces the sidebar browsing region while chat mode is
+# active, and the New Session routing.
+- insert:
+    - id: chat-ui
+      name: '@local/dsh-chat-ui'
